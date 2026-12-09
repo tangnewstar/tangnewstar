@@ -42,7 +42,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,go,docker,k8s,git,linux,mysql,redis,kafka,pytorch" />
+  <img src="https://skillicons.dev/icons?i=java,python,go,docker,k8s,git,linux,mysql,redis,kafka,pytorch&theme=light" />
 </p>
 
 ---
